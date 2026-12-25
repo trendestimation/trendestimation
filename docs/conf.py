@@ -3,7 +3,7 @@
 project = "trendestimation"
 author = "Heriberto Espino-Montelongo"
 copyright = "2026, Heriberto Espino-Montelongo"
-release = "0.1.0a0"
+release = "1.0.0"
 
 extensions = [
     "sphinx.ext.autodoc",

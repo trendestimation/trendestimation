@@ -6,7 +6,7 @@ trendestimation
    <div class="te-landing">
      <section class="te-hero" aria-labelledby="te-hero-title">
        <div class="te-hero-copy">
-         <div class="te-eyebrow"><span class="te-status-dot" aria-hidden="true"></span> Scientific Python <span class="te-eyebrow-divider" aria-hidden="true"></span> Pre-release 0.1</div>
+         <div class="te-eyebrow"><span class="te-status-dot" aria-hidden="true"></span> Scientific Python <span class="te-eyebrow-divider" aria-hidden="true"></span> Version 1.0.0</div>
          <h2 id="te-hero-title">Finite-difference<br><span>trend estimation.</span></h2>
          <p class="te-hero-description">Penalized least-squares smoothing for equally spaced time series. Estimate trends across admissible difference orders, select smoothing parameters with classical criteria, and inspect the mathematics behind the implementation.</p>
          <div class="te-actions">
