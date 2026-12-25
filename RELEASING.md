@@ -2,7 +2,7 @@
 
 Canonical repository: https://github.com/trendestimation/trendestimation
 
-Initial public alpha: 0.1.0a0; tag v0.1.0a0. Keep the version consistent in
+First stable release: 1.0.0; tag v1.0.0. Keep the version consistent in
 pyproject.toml, src/trendestimation/__init__.py, docs/conf.py and CITATION.cff.
 Do not create the release from the research fork. Do not claim a DOI or a
 published distribution until the corresponding service confirms it.
@@ -31,15 +31,15 @@ ordinary test suite also covers both adapters and absence of the dependency.
 ## 3. Archive and publish
 
 After CI is green on main and Zenodo is enabled, create a GitHub release
-tag v0.1.0a0 at the validated commit. Title: trendestimation v0.1.0a0 —
-Initial public alpha. Mark as pre-release, not draft. Summarize capabilities
+tag v1.0.0 at the validated commit. Title: trendestimation v1.0.0 —
+First stable release. Publish as a full release with the pre-release flag cleared. Summarize capabilities
 and limitations using CHANGELOG.md. Verify Zenodo receives the event and
 publishes the software record; review creator, license and version.
 
 Manually run the Publish tagged release to PyPI workflow on main with the
 tag as input. It builds, checks and smoke-tests the same tagged source
 before OIDC upload. Verify installation in a clean environment:
-python -m pip install "trendestimation==0.1.0a0"
+python -m pip install "trendestimation==1.0.0"
 
 Manually run Deploy public documentation on main. Confirm the live site
 and package pages work. Do not edit or reuse the published tag.

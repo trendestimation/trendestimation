@@ -23,7 +23,13 @@ A small scientific Python package implementing established PLS trend-smoothing m
 
 ## Installation
 
-The initial version is `0.1.0a0` (alpha). Install from the canonical repository:
+Once version 1.0.0 is available on PyPI, install it with:
+
+```bash
+python -m pip install trendestimation==1.0.0
+```
+
+For development, install from the canonical repository:
 
 ```bash
 git clone https://github.com/trendestimation/trendestimation.git

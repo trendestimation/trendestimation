@@ -9,7 +9,7 @@ authors:
     affiliation: "Universidad de las Américas Puebla (UDLAP)"
 repository-code: "https://github.com/trendestimation/trendestimation"
 url: "https://github.com/trendestimation/trendestimation"
-version: "0.1.0a0"
+version: "1.0.0"
 license: MIT
 keywords:
   - time series

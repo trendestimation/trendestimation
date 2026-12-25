@@ -22,4 +22,4 @@ __all__ = [
     "plot_forecast", "plot_forecast_dashboard", "plot_forecast_methods",
     "plot_residual_diagnostics", "plot_smoothness_comparison", "plot_smoothness_path",
 ]
-__version__ = "0.1.0a0"
+__version__ = "1.0.0"

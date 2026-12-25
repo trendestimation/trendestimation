@@ -1,4 +1,11 @@
-# TrendEstimation — architecture redesign handoff
+# trendestimation — v1.0.0 release handoff
+
+The architecture changes landed in upstream PR #4. The release branch prepares
+version 1.0.0 from that baseline. After review and merge, follow RELEASING.md
+to publish the GitHub release before running the PyPI workflow on main.
+Preserve the original alpha tag.
+
+## Historical architecture redesign handoff
 
 Status: fork topic branch established; initial finite-difference operator separation completed and 855 existing tests passed. Further implementation and validation pending.
 Maintainer-approved scope: comprehensive redesign for the first stable public version, with no requirement for backward-compatible historical APIs.

@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Published GitHub release tag (for example v0.1.0a0)
+        description: Published GitHub release tag (for example v1.0.0)
         required: true
         type: string
 

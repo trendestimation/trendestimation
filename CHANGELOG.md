@@ -5,6 +5,11 @@ in the source tree are not evidence of a published PyPI release.
 
 ## [Unreleased]
 
+## [1.0.0] — First stable version
+
+- Organize operators, models, solvers, smoothing, selection and forecasting into dedicated Python modules.
+- Keep direct spectral-weight fitting experimental. The numerical methods and dependencies are unchanged by the version update.
+
 ## [0.1.0a0] — Initial public alpha
 
 ### Added

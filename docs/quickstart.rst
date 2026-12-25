@@ -4,12 +4,11 @@ Getting started
 Installation
 ------------
 
-The initial version is an alpha release candidate. Once published to PyPI,
-install the exact alpha with:
+Once version 1.0.0 is available on PyPI, install it with:
 
 .. code-block:: console
 
-   python -m pip install trendestimation==0.1.0a0
+   python -m pip install trendestimation==1.0.0
 
 Alternatively, from a local clone of the canonical repository, install the
 package in editable mode:
